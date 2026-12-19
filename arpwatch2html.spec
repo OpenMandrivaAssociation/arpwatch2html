@@ -1,7 +1,7 @@
 Summary:	Convert the arpwatch flat-file into html
 Name:		arpwatch2html
 Version:	0.9
-Release:	8
+Release:	9
 License:	GPL
 Group:		System/Base
 URL:		https://sisms.no-ip.com/software/arpwatch2html/
